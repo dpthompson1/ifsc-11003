@@ -22,12 +22,29 @@ h1{
 }
 
 img {
-  width:100%;
+  /* width:100%;
   height:auto;
-  /* max-width: 100%; */
+  max-width: 100%; */
+  float: right;
+  margin-left: 15px; /* Adds breathing room between text and image */
+  margin-bottom: 10px;
+
+body {
+  font-family: "Oxanium", sans-serif;
+  margin:0;
+  width: 800px;
+  margin-left: 0;
+  margin-right: auto;
+  text-align: right;
 }
 
-/* .context-panel {
+}
 
-} /*
-
+.homepage {
+  display: flex;
+  flex-direction: column; /* Stacks multiple items vertically */
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+  min-height: 100vh;       /* Makes body fill the full screen height */
+  margin: 0;               /* Removes default browser margin */
+}

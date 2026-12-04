@@ -55,8 +55,8 @@ img{
 /* -------- Global Styles --------*/
 
 body{
-  font-family: "Oxanium", sans-serif;
-  margin:0;
+  -family: "Oxanium", sans-serif;
+  margin:0;font
 }
 
 header.primary{
