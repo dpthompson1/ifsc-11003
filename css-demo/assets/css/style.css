@@ -54,10 +54,10 @@ img{
 
 /* -------- Global Styles --------*/
 
-body{
-  -family: "Oxanium", sans-serif;
-  margin:0;font
-}
+body  {
+  font-family: "Oxanium", sans-serif;
+  margin:0;
+  }
 
 header.primary{
   
@@ -95,9 +95,10 @@ header.primary  p.subtitle{
   letter-spacing: -.2px;
 }
 
-header.primary nav.container{
+/* header.primary {}
+
+nav.container{} */
   
-}
 
 header.primary nav ul{
   padding:0;
@@ -195,9 +196,9 @@ border-bottom:1px solid #c0c0c0;
   list-style-type:square;
 }
 
-#practice dl{
-  
-}
+/* #practice dl{} */
+
+
 #practice dt{
   font-weight:bold;
 }
@@ -232,7 +233,9 @@ width:100%;
 border:1px solid #c0c0c0;
 border-collapse:collapse;  
 }
-table caption{}
+
+/* table caption{} */
+
 tr:nth-child(odd){
   background-color: rgba(0, 0, 0, 0.1); 
 }
