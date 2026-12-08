@@ -4,8 +4,9 @@
 
 html {
   box-sizing: border-box;
-  background-color: #dfdfdf;
+  background-color: #ffffff;
   font-family: "Oxanium", sans-serif;
+  margin-left:20px;
 }
 
 h1 {
@@ -17,22 +18,48 @@ img {
   height: auto;
 }
 
+/* --- VINYL PAGE SETTINGS ---*/
+
+.vinyl-article {
+  background-color: #ffffff;
+  font-family: "Oxanium", sans-serif;
+}
+
+.vinyl-article img {
+  margin-top: 0; 
+  width: 450px;
+  height: 50%;
+  float: right;
+}
+
+/* --- SYNTH PAGE SETTINGS ---*/
+
+
+.synth-article img {
+  margin-top: 0; 
+  margin-right: auto;
+  width: 65%;
+  height: 50%;
+  float: right;
+}
+
+
 
 /* --- HOMEPAGE SETTINGS ---*/
 
 .homepage {
   width: 100%;
   min-height: 100vh;
-  background-color: #001018;
+  background-color: #ffffff;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   /* Text settings */ 
-  color: #00e8f3;
+  color: #000000;
   text-align: center;
   a {
-  color: #ffffff;
+  color: #636363;
   }
 }
 
@@ -52,6 +79,7 @@ img {
   text-align: center;
 }
 
+/* --- LAYOUT SETTINGS -- */ 
 
 .container-left {
   font-size: 1.5rem;
