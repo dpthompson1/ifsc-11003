@@ -5,10 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Synthesizer</title>
-  <link href="assets/css/style.css" rel="stylesheet">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/accessible-slick-theme.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body>
+<body class="synth-page">
   <div class="container-left">
     <div>
       <p><a href="index.html">(Back to home page)</a> | <a href="article-radio.html">The Radio</a> | <a href="article-vinyl.html">Vinyl Records</a></p>
@@ -20,8 +23,17 @@
         </p>
     </div>
   </div>  
-</body>
 
-<div class="container-right">
-  <img class="synth-article" src="assets/img/synth.png" alt="Synthesizer">
-</div>
+  <!-- SLIDESHOW -->
+  <div class="container-right synth-slides fade" aria-label="Synthesizer slideshow">
+    <div><img src="assets/img/Synth1.jpg" alt="Synthesizer 1"></div>
+    <div><img src="assets/img/Synth2.jpg" alt="Synthesizer 2"></div>
+    <div><img src="assets/img/Synth3.jpg" alt="Synthesizer 3"></div>
+  </div>
+
+    <!-- Jquery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.21.0/prism.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+</body>

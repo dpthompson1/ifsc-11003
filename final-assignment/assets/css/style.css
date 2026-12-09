@@ -96,3 +96,51 @@ img {
   float: right;
   margin: 20px;
 }
+
+.synth-page {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.synth-page .container-left {
+  width: min(800px, calc(100vw - 40px));
+}
+
+
+/* --- SYNTH SLIDESHOW --- */
+
+.synth-slides img{
+  max-width:100%;
+}
+
+.synth-slides {
+  width: min(700px, calc(100vw - 40px));
+  max-width: 700px;
+  height: auto;
+  display: block;
+  margin: 40px;
+  float: right;
+}
+
+/* Customize Previous/Next/Dots/Autoplay */
+
+.slick-autoplay-toggle-button,
+.slick-prev .slick-prev-icon, .slick-next .slick-next-icon,
+.slick-dots li button .slick-dot-icon,
+.slick-dots li.slick-active button .slick-dot-icon {
+  color: black;
+}
+
+/* Customize Previous/Next/Dots/Autoplay - Active State */
+
+.slick-next:focus .slick-next-icon,
+.slick-next:focus .slick-prev-icon,
+.slick-prev:focus .slick-next-icon,
+.slick-prev:focus .slick-prev-icon,
+.slick-dots li button:focus .slick-dot-icon:before,
+.slick-dots li.slick-active button:focus .slick-dot-icon,
+.slick-autoplay-toggle-button:focus 
+{
+  color: #000000;
+}
